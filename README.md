@@ -21,3 +21,5 @@ Data Structure: Utilizes a struct for the Book data model to ensure a clean, low
 Encapsulation: Uses a Library class to manage an array of objects, keeping the data logic separate from the main execution loop.
 
 Memory Management: Currently uses a fixed-capacity array (100 books) for simplicity and speed.
+
+Support me guys (**http://buymeacoffee.com/kodrah**)
